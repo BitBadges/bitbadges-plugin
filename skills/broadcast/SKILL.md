@@ -53,7 +53,7 @@ bb tx <module> <action> <args> --from <key> -y
 
 Network flags:
 - Mainnet (default): no flag
-- Testnet: `--node https://rpc-testnet.bitbadges.io --chain-id bitbadges-2`
+- Testnet: `--node https://rpc-testnet.bitbadges.io --chain-id bitbadges-testnet-1`
 
 ## Path 1b — CLI keyring shortcut (`bb deploy --with-keyring --from <key>`)
 
